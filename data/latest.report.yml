@@ -2,124 +2,124 @@ about:
   description: "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster."
   license: Apache-2.0
   homepage: https://skypilot.ai/
-  head: ba7246f
+  head: b560c78
   archived: false
   latestVersion: "v0.15.0rc1"
   latestRelease: "v0.15.0rc1"
   latestPrerelease: "v0.13.2rc1"
-  collectedAt: 2026-12-02T21:35:36Z
+  collectedAt: 2026-12-04T01:18:20Z
 timeline:
   created: 2021-08-11
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-12-01
   lastRelease: 2026-12-01
   lastPrerelease: 2026-09-18
 popularity:
-  star: 10917
+  star: 10925
   watcher: 79
-  fork: 1387
+  fork: 1388
   release: 49
-  contributor: 314
-  pullRequest: 8124
+  contributor: 315
+  pullRequest: 8136
   issue: 3376
 language:
-  Python: 26212670
-  JavaScript: 2021401
+  Python: 26253350
+  JavaScript: 2021759
   Jinja: 272805
   Shell: 258754
   HTML: 188564
   Go: 52871
-  Go Template: 26126
+  Go Template: 26080
   CSS: 24249
   HCL: 14322
   C: 12398
   Dockerfile: 9260
   Makefile: 843
   Mako: 704
-totalBytes: 29094967
+totalBytes: 29135959
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 2
-    mergedPR: 156
-    openPR: 120
+    mergedPR: 150
+    openPR: 119
     closedIssue: 1
-    openIssue: 36
-    commit: 159
+    openIssue: 34
+    commit: 164
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 5
-    mergedPR: 317
-    openPR: 203
-    closedIssue: 10
-    openIssue: 64
-    commit: 341
+    mergedPR: 313
+    openPR: 206
+    closedIssue: 9
+    openIssue: 63
+    commit: 346
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 7
-    mergedPR: 475
-    openPR: 282
+    mergedPR: 473
+    openPR: 285
     closedIssue: 21
-    openIssue: 82
-    commit: 493
+    openIssue: 81
+    commit: 498
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 12
-    mergedPR: 960
-    openPR: 415
-    closedIssue: 73
+    mergedPR: 962
+    openPR: 420
+    closedIssue: 72
     openIssue: 122
-    commit: 963
+    commit: 968
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 20
-    mergedPR: 1926
-    openPR: 436
-    closedIssue: 265
+    mergedPR: 1908
+    openPR: 442
+    closedIssue: 264
     openIssue: 132
-    commit: 1883
+    commit: 1888
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 33
-    mergedPR: 4140
-    openPR: 437
+    mergedPR: 4142
+    openPR: 443
     closedIssue: 1320
     openIssue: 137
-    commit: 4063
+    commit: 4064
 total:
   release: 49
-  mergedPR: 6288
-  openPR: 438
+  mergedPR: 6292
+  openPR: 444
   closedIssue: 3217
   openIssue: 159
-  commit: 6236
+  commit: 6241
 ---
 path: /home/runner/.x-repo/github.com/skypilot-org/skypilot
-collectedAt: 2026-12-02T21:35:56Z
+collectedAt: 2026-12-04T01:18:43Z
 loc:
   Python:
-    code: 507192
-    comments: 52585
-    blanks: 80300
-    files: 1417
+    code: 507969
+    comments: 52655
+    blanks: 80445
+    files: 1419
   Json:
-    code: 49486
+    code: 50188
     comments: 0
     blanks: 0
     files: 48
   Jsx:
-    code: 35933
+    code: 35948
     comments: 3398
     blanks: 2897
     files: 102
   ReStructuredText:
-    code: 27344
+    code: 27347
     comments: 0
-    blanks: 12590
+    blanks: 12593
     files: 145
   Yaml:
     code: 19665
-    comments: 4477
+    comments: 4478
     blanks: 3204
     files: 517
   JavaScript:
@@ -233,10 +233,10 @@ loc:
     blanks: 27
     files: 15
 total:
-  code: 680599
-  comments: 80061
-  blanks: 109423
-  files: 2697
+  code: 682096
+  comments: 80132
+  blanks: 109571
+  files: 2699
 ---
 
 ---
