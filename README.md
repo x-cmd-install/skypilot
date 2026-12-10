@@ -14,14 +14,14 @@ x install skypilot
 
 ## Code insight
 
-Total: **683,948** lines of code across **2246** files in the top 5 languages.
+Total: **686,475** lines of code across **2249** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 515,473 | 53,289 | 81,624 | 1433 |
-| Json | 53,033 | 0 | 0 | 49 |
-| Jsx | 35,907 | 3,416 | 2,895 | 102 |
-| ReStructuredText | 27,422 | 0 | 12,636 | 145 |
+| Python | 517,827 | 53,395 | 81,837 | 1434 |
+| Json | 53,057 | 0 | 0 | 49 |
+| Jsx | 36,027 | 3,434 | 2,921 | 104 |
+| ReStructuredText | 27,451 | 0 | 12,647 | 145 |
 | Yaml | 19,758 | 4,488 | 3,208 | 517 |
 
 ## Source
@@ -33,26 +33,26 @@ Total: **683,948** lines of code across **2246** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.0rc1` (2026-12-01)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 10,945 · **Forks**: 1,395 · **Open issues**: 3,378 · **Contributors**: 317
+- **Stars**: 10,952 · **Forks**: 1,395 · **Open issues**: 3,379 · **Contributors**: 317
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 6331 · **Open PRs**: 441 · **Closed issues**: 3226 · **Open issues**: 152 · **Commits**: 6281
+- **Releases**: 49 · **Merged PRs**: 6339 · **Open PRs**: 439 · **Closed issues**: 3229 · **Open issues**: 150 · **Commits**: 6289
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 167 | 115 | 5 | 28 | 166 |
-| last60d | 2026-10-10 | 4 | 326 | 204 | 12 | 52 | 332 |
-| 90d | 2026-09-10 | 7 | 484 | 283 | 24 | 75 | 495 |
-| last180d | 2026-06-12 | 10 | 973 | 416 | 75 | 115 | 977 |
-| 360d | 2025-12-14 | 19 | 1911 | 439 | 264 | 124 | 1896 |
-| last720d | 2024-12-19 | 33 | 4174 | 440 | 1321 | 130 | 4099 |
+| 30d | 2026-11-10 | 2 | 166 | 111 | 5 | 28 | 174 |
+| last60d | 2026-10-11 | 4 | 331 | 204 | 13 | 51 | 340 |
+| 90d | 2026-09-11 | 7 | 485 | 272 | 25 | 75 | 503 |
+| last180d | 2026-06-13 | 10 | 977 | 409 | 78 | 113 | 985 |
+| 360d | 2025-12-15 | 19 | 1915 | 437 | 265 | 122 | 1904 |
+| last720d | 2024-12-20 | 33 | 4179 | 438 | 1322 | 128 | 4104 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for skypilot lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:21:09Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:42:19Z._
