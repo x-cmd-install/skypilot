@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.15.0"
   latestRelease: "v0.15.0"
   latestPrerelease: "v0.13.2rc1"
-  collectedAt: 2026-12-25T05:47:41Z
+  collectedAt: 2026-12-26T05:41:22Z
 timeline:
   created: 2021-08-11
   lastCommit: 2026-12-25
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 2026-09-18
 popularity:
-  star: 11010
+  star: 11012
   watcher: 78
   fork: 1435
   release: 50
   contributor: 322
-  pullRequest: 8308
+  pullRequest: 8313
   issue: 3389
 language:
   Python: 27586358
@@ -39,63 +39,63 @@ language:
 totalBytes: 30562241
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 2
-    mergedPR: 115
-    openPR: 121
-    closedIssue: 4
+    mergedPR: 110
+    openPR: 123
+    closedIssue: 3
     openIssue: 23
     commit: 134
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 4
-    mergedPR: 287
+    mergedPR: 279
     openPR: 206
     closedIssue: 11
-    openIssue: 44
+    openIssue: 43
     commit: 310
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 6
-    mergedPR: 454
-    openPR: 285
+    mergedPR: 450
+    openPR: 288
     closedIssue: 24
-    openIssue: 68
+    openIssue: 67
     commit: 486
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 11
-    mergedPR: 967
+    mergedPR: 960
     openPR: 428
-    closedIssue: 91
-    openIssue: 109
+    closedIssue: 95
+    openIssue: 104
     commit: 981
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 18
-    mergedPR: 1895
+    mergedPR: 1892
     openPR: 462
-    closedIssue: 248
-    openIssue: 115
+    closedIssue: 251
+    openIssue: 111
     commit: 1898
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 34
-    mergedPR: 4210
+    mergedPR: 4209
     openPR: 463
-    closedIssue: 1329
-    openIssue: 121
-    commit: 4135
+    closedIssue: 1331
+    openIssue: 117
+    commit: 4134
 total:
   release: 50
   mergedPR: 6392
   openPR: 464
-  closedIssue: 3246
-  openIssue: 143
+  closedIssue: 3250
+  openIssue: 139
   commit: 6341
 ---
 path: /home/runner/.x-repo/github.com/skypilot-org/skypilot
-collectedAt: 2026-12-25T05:47:59Z
+collectedAt: 2026-12-26T05:41:45Z
 loc:
   Python:
     code: 534842
