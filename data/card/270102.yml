@@ -1,0 +1,242 @@
+about:
+  description: "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster."
+  license: Apache-2.0
+  homepage: https://skypilot.ai/
+  head: 06eba17
+  archived: false
+  latestVersion: "v0.15.0"
+  latestRelease: "v0.15.0"
+  latestPrerelease: "v0.13.2rc1"
+  collectedAt: 2027-01-02T06:00:16Z
+timeline:
+  created: 2021-08-11
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-16
+  lastRelease: 2026-12-16
+  lastPrerelease: 2026-09-18
+popularity:
+  star: 11031
+  watcher: 77
+  fork: 1453
+  release: 50
+  contributor: 324
+  pullRequest: 8338
+  issue: 3396
+language:
+  Python: 27649627
+  JavaScript: 2103675
+  Jinja: 274829
+  Shell: 268445
+  HTML: 188564
+  Go: 52871
+  Go Template: 26080
+  CSS: 24249
+  HCL: 14322
+  C: 12398
+  Dockerfile: 9259
+  Makefile: 843
+  Mako: 704
+totalBytes: 30625866
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 76
+    openPR: 116
+    closedIssue: 2
+    openIssue: 18
+    commit: 104
+  last60d:
+    since: 2026-11-03
+    release: 3
+    mergedPR: 254
+    openPR: 212
+    closedIssue: 13
+    openIssue: 44
+    commit: 283
+  last90d:
+    since: 2026-10-04
+    release: 6
+    mergedPR: 423
+    openPR: 290
+    closedIssue: 25
+    openIssue: 69
+    commit: 471
+  last180d:
+    since: 2026-07-06
+    release: 11
+    mergedPR: 926
+    openPR: 436
+    closedIssue: 97
+    openIssue: 104
+    commit: 948
+  last360d:
+    since: 2026-01-07
+    release: 18
+    mergedPR: 1868
+    openPR: 472
+    closedIssue: 253
+    openIssue: 112
+    commit: 1879
+  last720d:
+    since: 2025-01-12
+    release: 34
+    mergedPR: 4203
+    openPR: 473
+    closedIssue: 1330
+    openIssue: 118
+    commit: 4125
+total:
+  release: 50
+  mergedPR: 6397
+  openPR: 474
+  closedIssue: 3256
+  openIssue: 140
+  commit: 6348
+---
+path: /home/runner/.x-repo/github.com/skypilot-org/skypilot
+collectedAt: 2027-01-02T06:00:35Z
+loc:
+  Python:
+    code: 536045
+    comments: 54686
+    blanks: 84248
+    files: 1449
+  Json:
+    code: 53370
+    comments: 0
+    blanks: 0
+    files: 50
+  Jsx:
+    code: 37265
+    comments: 3557
+    blanks: 3044
+    files: 111
+  ReStructuredText:
+    code: 27729
+    comments: 0
+    blanks: 12736
+    files: 145
+  Yaml:
+    code: 19809
+    comments: 4512
+    blanks: 3212
+    files: 518
+  JavaScript:
+    code: 13898
+    comments: 1901
+    blanks: 1308
+    files: 90
+  Jinja2:
+    code: 5725
+    comments: 6
+    blanks: 488
+    files: 51
+  Sh:
+    code: 5184
+    comments: 1517
+    blanks: 824
+    files: 65
+  Svg:
+    code: 2338
+    comments: 40
+    blanks: 52
+    files: 24
+  Go:
+    code: 1585
+    comments: 168
+    blanks: 158
+    files: 14
+  Css:
+    code: 1204
+    comments: 159
+    blanks: 155
+    files: 3
+  Pan:
+    code: 502
+    comments: 0
+    blanks: 19
+    files: 1
+  Html:
+    code: 483
+    comments: 20
+    blanks: 28
+    files: 14
+  Hcl:
+    code: 469
+    comments: 8
+    blanks: 42
+    files: 9
+  Protobuf:
+    code: 425
+    comments: 127
+    blanks: 80
+    files: 4
+  C:
+    code: 361
+    comments: 40
+    blanks: 42
+    files: 1
+  Dockerfile:
+    code: 174
+    comments: 72
+    blanks: 51
+    files: 5
+  Bash:
+    code: 155
+    comments: 105
+    blanks: 39
+    files: 2
+  Toml:
+    code: 71
+    comments: 9
+    blanks: 8
+    files: 7
+  Ini:
+    code: 52
+    comments: 85
+    blanks: 30
+    files: 2
+  Autoconf:
+    code: 35
+    comments: 4
+    blanks: 2
+    files: 1
+  Makefile:
+    code: 35
+    comments: 11
+    blanks: 14
+    files: 2
+  Batch:
+    code: 26
+    comments: 1
+    blanks: 8
+    files: 1
+  Bitbake:
+    code: 10
+    comments: 1
+    blanks: 4
+    files: 1
+  Jupyter:
+    code: 0
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 13983
+    blanks: 6059
+    files: 158
+  Text:
+    code: 0
+    comments: 332
+    blanks: 27
+    files: 15
+total:
+  code: 715884
+  comments: 82542
+  blanks: 113739
+  files: 2744
+---
+
+---
